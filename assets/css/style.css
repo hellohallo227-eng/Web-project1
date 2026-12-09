@@ -8,4 +8,6 @@ html {
 /* Khôi phục cỡ chữ mặc định với 1rem = 10px */
 body {
   font-size: 1.6rem;
+  /* font-family: "Sen", sans-serif; */
+  font-family: "Poppins", sans-serif;
 }
