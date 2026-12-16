@@ -452,7 +452,7 @@ header {
   background: var(--primary-color);
   cursor: default;
 }
-/* =====================================Features======================================= */
+/* =====================================Features 1======================================= */
 .features {
   margin-top: 135px;
   padding: 65px 0;
@@ -461,6 +461,7 @@ header {
   display: flex;
   justify-content: space-between;
 }
+
 .features .images {
   display: flex;
   gap: 30px;
@@ -474,7 +475,7 @@ header {
 .features .images img.lower {
   margin-top: 34px;
 }
-.features .content {
+.features .body .content {
   width: 41%;
   display: flex;
   flex-direction: column;
@@ -492,4 +493,103 @@ header {
   width: 137px;
   height: 50px;
   margin-top: 32px;
+}
+/* =====================================Features 2======================================= */
+.features-2nd {
+  margin-top: 70px;
+}
+.features-2nd .body {
+  display: flex;
+  flex-direction: row-reverse;
+}
+.features-2nd .body .content {
+  width: 49%;
+}
+.features-2nd .images img {
+  width: 470px;
+  height: 440px;
+  border-radius: 16px;
+}
+/* =====================================Blogs======================================= */
+.blogs {
+  margin-top: 135px;
+  padding: 96px 0;
+  background-color: #fffcf4ff;
+}
+.blogs .blog-top {
+  text-align: center;
+  /* display: flex;
+  flex-direction: column;
+  align-items: center; */
+}
+.blogs .blog-top .desc {
+  margin: 16px auto 0;
+  color: #696262ff;
+  line-height: 1.75;
+  font-size: 1.6rem;
+  width: 454px;
+}
+.blogs .blog-list {
+  display: flex;
+  margin-top: 55px;
+  gap: 30px;
+}
+.blogs .item {
+  width: 33.33%;
+  background-color: #fff;
+  border-radius: 16px;
+  height: 467px;
+}
+.blogs .item :hover {
+  box-shadow: 0px 16px 32px 0px #0000000d;
+}
+.blogs .item .thumb {
+  width: 100%;
+  height: 250px;
+  border-radius: 16px 16px 0px 0px;
+}
+.blogs .item .info {
+  padding: 20px 20px 28px;
+}
+.blogs .info .date {
+  color: #5f5b53ff;
+  font-size: 1.4rem;
+  line-height: 1.8;
+  padding-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+.blogs .info .date::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  margin-right: 4px;
+}
+.blogs .info .date::after {
+  content: "";
+  display: inline-block;
+  right: -27px;
+  width: 160px;
+  height: 1px;
+  border-radius: 0.5px;
+  background: #e2dfda;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.blogs .info .title {
+  color: #171100ff;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.75;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.blogs .info .btn:hover {
+  background-color: var(--primary-color);
 }
