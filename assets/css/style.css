@@ -533,12 +533,16 @@ header {
   display: flex;
   margin-top: 55px;
   gap: 30px;
+  overflow: hidden;
+
 }
 .blogs .item {
-  width: 33.33%;
+  width: calc(33.33% - 20px);
   background-color: #fff;
   border-radius: 16px;
   height: 467px;
+  flex-shrink: 0;
+  
 }
 .blogs .item :hover {
   box-shadow: 0px 16px 32px 0px #0000000d;
@@ -587,9 +591,28 @@ header {
   font-weight: 600;
   line-height: 1.75;
   margin-top: 12px;
-  margin-bottom: 12px;
 }
-
-.blogs .info .btn:hover {
+.blogs .item .btn {
+  margin-top: 12px;
+  font-size: 1.4rem;
+}
+.blogs .item .btn:hover {
   background-color: var(--primary-color);
+}
+.blogs .dots {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 38px;
+}
+.blogs .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #5f5b53ff;
+  cursor: pointer;
+}
+.blogs .dot.active {
+  background-color: var(--primary-color);
+  cursor: default;
 }
